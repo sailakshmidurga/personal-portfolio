@@ -3,14 +3,14 @@ export const personal = {
   name: 'Sai Lakshmi Durga Koneti',
   shortName: 'Sai Lakshmi',
   title: 'Full Stack Developer',
-  roles: ['Backend Engineer', 'Full Stack Developer', 'API Architect', 'React Developer'],
+  roles: ['Backend Engineer', 'Full Stack Developer', 'React Developer'],
   tagline: 'Building robust backend systems, event-driven architectures, and responsive UIs.',
-  bio: `Computer Science student with hands-on experience building backend services, REST APIs, and event-driven systems. I specialize in JavaScript, Node.js, PostgreSQL, and RabbitMQ, with a strong passion for building scalable, production-ready systems. I also develop responsive user interfaces and optimize performance for large-scale datasets.`,
+  bio: `Computer Science student with hands-on experience building backend services, REST APIs, and event-driven systems. I specialize in JavaScript, Node.js, and PostgreSQL, with a strong passion for building scalable, production-ready systems. I also develop responsive user interfaces and optimize performance for large-scale datasets.`,
   location: 'Rajahmundry, Andhra Pradesh, India',
   email: 'konetisailakshmidurga@gmail.com',
   github: 'https://github.com/sailakshmidurga',
   linkedin: 'https://www.linkedin.com/in/sai-lakshmi-k-b7b61a2a4/',
-  resumeUrl: 'https://drive.google.com/uc?export=download&id=1JplB-eGTheLdlIvaiAR_sX60LXVQ2AfB',
+  resumeUrl: 'https://drive.google.com/file/d/12E0cK1b741UhuLKfBqj5QriGqrwwt4Hn/view?usp=drive_link',
 }
 
 // ─── Skills ──────────────────────────────────────────────────────────────────
@@ -106,7 +106,7 @@ export const experience = [
 
 // ─── Education ────────────────────────────────────────────────────────────────
 export const education = [
-  { degree: 'B.Tech — Computer Science & Engineering', institution: 'Aditya College of Engineering and Technology', score: 'CGPA: 8.96', scoreType: 'cgpa', icon: '🎓', current: true },
+  { degree: 'B.Tech — Computer Science & Engineering', institution: 'Aditya College of Engineering and Technology', score: 'CGPA: 9.03', scoreType: 'cgpa', icon: '🎓', current: true },
   { degree: 'Intermediate (MPC)', institution: 'Sree Vijaya Durga Junior College', score: '985 / 1000', scoreType: 'marks', icon: '📘', current: false },
   { degree: 'SSC (10th Grade)', institution: 'Sraddha Smart School', score: '600 / 600', scoreType: 'marks', icon: '🏫', current: false },
 ]
